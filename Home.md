@@ -28,7 +28,7 @@ git fetch origin
 git checkout ブランチ名
 ``` 
 ### CopilotにIssueを作成
-
+CopilotにIssueを作成してもらうため以下を参考にします
 [参考](https://aadojo.alterbooth.com/entry/2025/05/20/161502)
 ## Labelの更新
 labelを設定したいリポジトリのディレクトリに移動します。
